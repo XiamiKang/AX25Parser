@@ -1,0 +1,13 @@
+/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/AFSK1200Demodulator.swift
+/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/AFSK1200Filters.swift
+/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/AFSK1200Modulator.swift
+/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/AFSK1200MultiDemodulator.swift
+/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/CRC.swift
+/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/Filter.swift
+/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/Packet.swift
+/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/PacketDemodulator.swift
+/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/PacketHandler.swift
+/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/PacketModulator.swift
+/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/SoundcardConsumer.swift
+/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/SoundcardProducer.swift
+/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/TransmitController.swift

@@ -1,0 +1,3 @@
+module AX25Parser {
+    header "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/include/AX25Parser-Swift.h"
+}

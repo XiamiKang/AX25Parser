@@ -1,0 +1,409 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.AX25Parser-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/sources",
+      "importPath" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/AFSK1200Demodulator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/AFSK1200Filters.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/AFSK1200Modulator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/AFSK1200MultiDemodulator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/CRC.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/Filter.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/Packet.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/PacketDemodulator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/PacketHandler.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/PacketModulator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/SoundcardConsumer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/SoundcardProducer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/TransmitController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "AX25Parser",
+      "moduleOutputPath" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/Modules/AX25Parser.swiftmodule",
+      "objects" : [
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/AFSK1200Demodulator.swift.o",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/AFSK1200Filters.swift.o",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/AFSK1200Modulator.swift.o",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/AFSK1200MultiDemodulator.swift.o",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/CRC.swift.o",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/Filter.swift.o",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/Packet.swift.o",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/PacketDemodulator.swift.o",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/PacketHandler.swift.o",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/PacketModulator.swift.o",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/SoundcardConsumer.swift.o",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/SoundcardProducer.swift.o",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/TransmitController.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx11.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/include/AX25Parser-Swift.h",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g"
+      ],
+      "outputFileMapPath" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/AFSK1200Demodulator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/AFSK1200Filters.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/AFSK1200Modulator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/AFSK1200MultiDemodulator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/CRC.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/Filter.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/Packet.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/PacketDemodulator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/PacketHandler.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/PacketModulator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/SoundcardConsumer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/SoundcardProducer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/TransmitController.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/Modules/AX25Parser.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/AFSK1200Demodulator.swift",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/AFSK1200Filters.swift",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/AFSK1200Modulator.swift",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/AFSK1200MultiDemodulator.swift",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/CRC.swift",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/Filter.swift",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/Packet.swift",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/PacketDemodulator.swift",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/PacketHandler.swift",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/PacketModulator.swift",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/SoundcardConsumer.swift",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/SoundcardProducer.swift",
+        "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/TransmitController.swift"
+      ],
+      "tempsPath" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "AX25Parser" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "AX25Parser",
+      "-c",
+      "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/AFSK1200Demodulator.swift",
+      "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/AFSK1200Filters.swift",
+      "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/AFSK1200Modulator.swift",
+      "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/AFSK1200MultiDemodulator.swift",
+      "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/CRC.swift",
+      "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/Filter.swift",
+      "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/Packet.swift",
+      "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/PacketDemodulator.swift",
+      "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/PacketHandler.swift",
+      "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/PacketModulator.swift",
+      "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/SoundcardConsumer.swift",
+      "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/SoundcardProducer.swift",
+      "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/TransmitController.swift",
+      "-I",
+      "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx11.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/include/AX25Parser-Swift.h",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "AX25Parser" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/AFSK1200Demodulator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/AFSK1200Filters.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/AFSK1200Modulator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/AFSK1200MultiDemodulator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/CRC.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/Filter.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/Packet.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/PacketDemodulator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/PacketHandler.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/PacketModulator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/SoundcardConsumer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/SoundcardProducer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/txts/Downloads/javAX25-master/AX25Parser/Sources/AX25Parser/TransmitController.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/AX25Parser.build/sources"
+    },
+    "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/txts/Downloads/javAX25-master/AX25Parser/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}
